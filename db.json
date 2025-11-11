@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "id": "34d8",
+      "title": "спорт",
+      "body": "футбол и т.д",
+      "author": "John Doe"
+    },
+    {
+      "id": "b10d",
+      "title": "культура",
+      "body": "спектакли, афиша",
+      "author": "Mary Jane"
+    },
+    {
+      "id": "305c",
+      "title": "книги",
+      "body": "детские, научные",
+      "author": "Tom Soyer"
+    }
+  ]
+}

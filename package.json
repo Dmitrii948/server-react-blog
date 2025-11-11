@@ -1,0 +1,12 @@
+{
+  "name": "react-blog-server",
+  "version": "1.0.0",
+  "description": "JSON Server for react-blog",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.0"
+  }
+}
